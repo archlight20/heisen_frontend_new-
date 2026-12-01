@@ -1395,6 +1395,8 @@
                 yrs</span></li>
             <li><span>Kanishk Sharma</span><span class="tp-bar"><i style="--w:25%"></i></span><span class="tp-pill">1+
                 yr</span></li>
+            <li><span>Prachet Negi</span><span class="tp-bar"><i style="--w:25%"></i></span><span class="tp-pill">1+
+                yr</span></li>
           </ul>
         </div>
       </div>
@@ -1812,6 +1814,15 @@
             hoverLine: "Building smart systems and AI workflows.",
             photoSrc: "assets/images/team/piyush.webp",
             photoAlt: "Piyush, AI & Automation Developer"
+          },
+          {
+            name: "Prachet Singh Negi",
+            role: "AI & Automation Developer",
+            badge: "1+ yr",
+            bio: "Engineers intelligent workflows, LLM integrations, and custom automation pipelines for modern teams.",
+            hoverLine: "Automating complex workflows with clarity.",
+            photoSrc: "assets/images/team/prachet-singh-negi.webp",
+            photoAlt: "Prachet Singh Negi, AI & Automation Developer"
           }
         ]
       },
@@ -1877,7 +1888,9 @@
             html += '        <!-- Photo slot: Replace .tp-ph with <img> once approved -->';
             html += '        <div class="tp-ph"><span>Image required</span></div>';
           }
-          html += '        <span class="tp-pill tp-badge">' + member.badge + '</span>';
+          if (member.badge) {
+            html += '        <span class="tp-pill tp-badge">' + member.badge + '</span>';
+          }
           html += '        <p class="tp-hover-line">' + member.hoverLine + '</p>';
           html += '      </div>';
           html += '      <div class="tp-card-body">';
