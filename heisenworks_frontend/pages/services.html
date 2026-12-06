@@ -97,201 +97,155 @@
 </head>
 
 <body class="svc-page">
-  <a href="#main" class="skip-link">Skip to content</a>
+<a href="#main" class="skip-link">Skip to content</a>
 
-  <!-- GLOBAL HEADER -->
-  <header id="header">
-    <div class="header-inner">
-      <a href="/" class="brand-btn" aria-label="HeisenWorks Home">
-        <svg class="brand-logo-img" viewBox="0 0 190 214" role="img" aria-label="HeisenWorks"
-          style="color: #111111; aspect-ratio: 190 / 214; height: 1.75rem; width: auto;">
-          <use href="assets/images/logos/heisenworks-mark.svg#hw-mark" fill="currentColor" />
-        </svg>
-        <span class="brand-divider"></span>
-        <span style="font-weight: 600; letter-spacing: -0.02em">HeisenWorks</span>
-      </a>
+<!-- GLOBAL HEADER -->
+<header id="header">
+  <div class="header-inner">
+    <a href="/" class="brand-btn" aria-label="HeisenWorks Home">
+      <svg class="brand-logo-img" viewBox="0 0 190 214" role="img" aria-label="HeisenWorks" style="color: #111111; aspect-ratio: 190 / 214; height: 1.75rem; width: auto;"><use href="assets/images/logos/heisenworks-mark.svg#hw-mark" fill="currentColor" /></svg>
+      <span class="brand-divider"></span>
+      <span style="font-weight: 600; letter-spacing: -0.02em">HeisenWorks</span>
+    </a>
 
-      <nav class="nav-primary" aria-label="Main Navigation">
-        <ul class="nav-list">
-          <li><a href="/" class="nav-item-btn ">Home</a></li>
-          <li><a href="/team" class="nav-item-btn ">Team</a></li>
-          <li><a href="/work" class="nav-item-btn ">Work</a></li>
-          <li><a href="/services" class="nav-item-btn active">Services</a></li>
-          <li><a href="/pricing" class="nav-item-btn ">FAQ</a></li>
-          <li><a href="/reviews" class="nav-item-btn ">Reviews</a></li>
-          <li><a href="/contact" class="nav-item-btn ">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="header-right">
-        <div class="clock-chip">
-          <span class="clock-label">Studio time</span>
-          <span class="clock-time" id="live-time">9:41am IST</span>
-          <span class="clock-sep">•</span>
-          <span class="clock-date" id="live-date">3 Nov, 2026</span>
-        </div>
-        <button class="menu-btn" onclick="window.openNavMenu()" aria-label="Toggle Navigation Menu">
-          <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" style="width: 14px; height: 14px;">
-            <path d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-          <span class="menu-text">Menu</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- NAVIGATION DRAWER -->
-  <div id="nav-menu" role="dialog" aria-modal="true" aria-label="Navigation Menu">
-    <div class="shell nav-menu-top">
-      <div style="display:flex; align-items:center; gap:0.5rem; font-size:1.125rem; font-weight:600;">
-        <img src="assets/images/logos/heisenworks-logo-light.png" alt="HeisenWorks" class="brand-logo-img" width="32"
-          height="32" loading="eager" decoding="async" />
-        <span class="brand-divider"></span>
-        <span style="font-weight: 600; letter-spacing: -0.02em">HeisenWorks</span>
-      </div>
-      <button class="nav-menu-close-btn" onclick="window.closeNavMenu()">
-        <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-          stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 4l16 16M20 4 4 20" />
-        </svg>
-        <span>Close</span>
-      </button>
-    </div>
-
-    <div class="shell nav-menu-body">
-      <ul class="nav-menu-list">
-        <li><a href="/" class="nav-menu-link-btn "><span class="nav-menu-idx">01</span><span>Home</span></a></li>
-        <li><a href="/team" class="nav-menu-link-btn "><span class="nav-menu-idx">02</span><span>Team</span></a></li>
-        <li><a href="/work" class="nav-menu-link-btn "><span class="nav-menu-idx">03</span><span>Work</span></a></li>
-        <li><a href="/services" class="nav-menu-link-btn active"><span
-              class="nav-menu-idx">04</span><span>Services</span></a></li>
-        <li><a href="/pricing" class="nav-menu-link-btn "><span class="nav-menu-idx">05</span><span>FAQ</span></a></li>
-        <li><a href="/reviews" class="nav-menu-link-btn "><span class="nav-menu-idx">06</span><span>Reviews</span></a>
-        </li>
-        <li><a href="/contact" class="nav-menu-link-btn "><span class="nav-menu-idx">07</span><span>Contact</span></a>
-        </li>
+    <nav class="nav-primary" aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="/" class="nav-item-btn ">Home</a></li>
+        <li><a href="/team" class="nav-item-btn ">Team</a></li>
+        <li><a href="/work" class="nav-item-btn ">Work</a></li>
+        <li><a href="/services" class="nav-item-btn active">Services</a></li>
+        <li><a href="/pricing" class="nav-item-btn ">FAQ</a></li>
+        <li><a href="/reviews" class="nav-item-btn ">Reviews</a></li>
+        <li><a href="/contact" class="nav-item-btn ">Contact</a></li>
       </ul>
-    </div>
+    </nav>
 
-    <div class="shell nav-menu-bottom">
-      <span id="nav-menu-clock">Studio time (IST)</span>
-      <button class="nav-menu-start-cta" onclick="window.closeNavMenu(); window.openRequestModal();">
-        Start a project →
+    <div class="header-right">
+      <div class="clock-chip">
+        <span class="clock-label">Studio time</span>
+        <span class="clock-time" id="live-time">9:41am IST</span>
+        <span class="clock-sep">•</span>
+        <span class="clock-date" id="live-date">3 Nov, 2026</span>
+      </div>
+      <button class="menu-btn" onclick="window.openNavMenu()" aria-label="Toggle Navigation Menu">
+        <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" style="width: 14px; height: 14px;">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <span class="menu-text">Menu</span>
       </button>
     </div>
   </div>
+</header>
 
-  <main id="main">
-    <!-- 1. HEADER BAND (.svc-hero) -->
-    <section class="svc-hero">
-      <div class="svc-hero-inner">
-        <div class="svc-hero-top">
-          <div class="svc-hero-tag">[ OUR SERVICES ]</div>
-          <h1 class="svc-hero-h1">Engineering &amp; Design Built Around Outcomes</h1>
-        </div>
-        <div class="svc-hero-sub">
-          <div class="svc-hero-spacer"></div>
-          <p class="svc-hero-lead">From initial architecture to ongoing monthly care, we engineer custom digital
-            products built for speed, security, and measurable conversion.</p>
-          <div class="svc-hero-stat">DISCIPLINES [06]</div>
-        </div>
-      </div>
-    </section>
+<!-- NAVIGATION DRAWER -->
+<div id="nav-menu" role="dialog" aria-modal="true" aria-label="Navigation Menu">
+  <div class="shell nav-menu-top">
+    <div style="display:flex; align-items:center; gap:0.5rem; font-size:1.125rem; font-weight:600;">
+      <img src="assets/images/logos/heisenworks-logo-light.png" alt="HeisenWorks" class="brand-logo-img" width="32" height="32" loading="eager" decoding="async" />
+      <span class="brand-divider"></span>
+      <span style="font-weight: 600; letter-spacing: -0.02em">HeisenWorks</span>
+    </div>
+    <button class="nav-menu-close-btn" onclick="window.closeNavMenu()">
+      <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4l16 16M20 4 4 20" />
+      </svg>
+      <span>Close</span>
+    </button>
+  </div>
 
-    <!-- 2. MOBILE STICKY TOP BAR (< 1024px) -->
-    <div class="svc-mobile-sticky" aria-hidden="true">
-      <div class="svc-mobile-bar-inner">
-        <span class="svc-mobile-counter">01 / 06</span>
-        <span class="svc-mobile-title">Web Design &amp; Dev</span>
+  <div class="shell nav-menu-body">
+    <ul class="nav-menu-list">
+      <li><a href="/" class="nav-menu-link-btn "><span class="nav-menu-idx">01</span><span>Home</span></a></li>
+      <li><a href="/team" class="nav-menu-link-btn "><span class="nav-menu-idx">02</span><span>Team</span></a></li>
+      <li><a href="/work" class="nav-menu-link-btn "><span class="nav-menu-idx">03</span><span>Work</span></a></li>
+      <li><a href="/services" class="nav-menu-link-btn active"><span class="nav-menu-idx">04</span><span>Services</span></a></li>
+      <li><a href="/pricing" class="nav-menu-link-btn "><span class="nav-menu-idx">05</span><span>FAQ</span></a></li>
+      <li><a href="/reviews" class="nav-menu-link-btn "><span class="nav-menu-idx">06</span><span>Reviews</span></a></li>
+      <li><a href="/contact" class="nav-menu-link-btn "><span class="nav-menu-idx">07</span><span>Contact</span></a></li>
+    </ul>
+  </div>
+
+  <div class="shell nav-menu-bottom">
+    <span id="nav-menu-clock">Studio time (IST)</span>
+    <button class="nav-menu-start-cta" onclick="window.closeNavMenu(); window.openRequestModal();">
+      Start a project →
+    </button>
+  </div>
+</div>
+
+<main id="main">
+  <!-- 1. HEADER BAND (.svc-hero) -->
+  <section class="svc-hero">
+    <div class="svc-hero-inner">
+      <div class="svc-hero-top">
+        <div class="svc-hero-tag">[ OUR SERVICES ]</div>
+        <h1 class="svc-hero-h1">Engineering &amp; Design Built Around Outcomes</h1>
       </div>
-      <div class="svc-mobile-progress-track">
-        <div class="svc-mobile-progress-bar"></div>
+      <div class="svc-hero-sub">
+        <div class="svc-hero-spacer"></div>
+        <p class="svc-hero-lead">From initial architecture to ongoing monthly care, we engineer custom digital products built for speed, security, and measurable conversion.</p>
+        <div class="svc-hero-stat">DISCIPLINES [06]</div>
       </div>
     </div>
+  </section>
 
-    <!-- 3. SERVICES SECTION (300px 1fr on desktop) -->
-    <section class="svc-main-section">
-      <div class="svc-container">
+  <!-- 2. MOBILE STICKY TOP BAR (< 1024px) -->
+  <div class="svc-mobile-sticky" aria-hidden="true">
+    <div class="svc-mobile-bar-inner">
+      <span class="svc-mobile-counter">01 / 06</span>
+      <span class="svc-mobile-title">Web Design &amp; Dev</span>
+    </div>
+    <div class="svc-mobile-progress-track">
+      <div class="svc-mobile-progress-bar"></div>
+    </div>
+  </div>
 
-        <!-- DESKTOP STICKY LEFT SIDEBAR (>= 1024px) -->
-        <aside class="svc-sidebar-col" aria-label="Services Navigation">
-          <div class="svc-sidebar-sticky">
-            <div class="svc-sidebar-top">
-              <!-- 176px tall, 2px wide vertical rail -->
-              <div class="svc-rail">
-                <div class="svc-rail-bar"></div>
-                <div class="svc-rail-dots">
-                  <button type="button" class="svc-rail-dot is-active"
-                    aria-label="Go to service 01: Web Design &amp; Dev"></button>
-                  <button type="button" class="svc-rail-dot"
-                    aria-label="Go to service 02: Site Care &amp; Hosting"></button>
-                  <button type="button" class="svc-rail-dot"
-                    aria-label="Go to service 03: UI/UX Design Systems"></button>
-                  <button type="button" class="svc-rail-dot"
-                    aria-label="Go to service 04: Branding &amp; Identity"></button>
-                  <button type="button" class="svc-rail-dot"
-                    aria-label="Go to service 05: Video &amp; Content"></button>
-                  <button type="button" class="svc-rail-dot"
-                    aria-label="Go to service 06: Motion &amp; 3D Web"></button>
-                </div>
-              </div>
+  <!-- 3. SERVICES SECTION (300px 1fr on desktop) -->
+  <section class="svc-main-section">
+    <div class="svc-container">
 
-              <!-- Icon, Counter & Title -->
-              <div class="svc-sidebar-info">
-                <div class="svc-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <polyline points="16 18 22 12 16 6"></polyline>
-                    <polyline points="8 6 2 12 8 18"></polyline>
-                  </svg>
-                </div>
-                <div class="svc-sidebar-counter">01 / 06</div>
-                <h2 class="svc-sidebar-title">Web Design &amp; Dev</h2>
+      <!-- DESKTOP STICKY LEFT SIDEBAR (>= 1024px) -->
+      <aside class="svc-sidebar-col" aria-label="Services Navigation">
+        <div class="svc-sidebar-sticky">
+          <div class="svc-sidebar-top">
+            <!-- 176px tall, 2px wide vertical rail -->
+            <div class="svc-rail">
+              <div class="svc-rail-bar"></div>
+              <div class="svc-rail-dots">
+                <button type="button" class="svc-rail-dot is-active" aria-label="Go to service 01: Web Design &amp; Dev"></button>
+                <button type="button" class="svc-rail-dot" aria-label="Go to service 02: Site Care &amp; Hosting"></button>
+                <button type="button" class="svc-rail-dot" aria-label="Go to service 03: UI/UX Design Systems"></button>
+                <button type="button" class="svc-rail-dot" aria-label="Go to service 04: Branding &amp; Identity"></button>
+                <button type="button" class="svc-rail-dot" aria-label="Go to service 05: Video &amp; Content"></button>
+                <button type="button" class="svc-rail-dot" aria-label="Go to service 06: Motion &amp; 3D Web"></button>
               </div>
             </div>
 
-            <!-- Compact Index Nav -->
-            <nav class="svc-nav">
-              <a class="svc-nav-link is-active" href="#svc-01"><span class="svc-nav-dash"></span><span>01 Web Design
-                  &amp; Dev</span></a>
-              <a class="svc-nav-link" href="#svc-02"><span class="svc-nav-dash"></span><span>02 Site Care &amp;
-                  Hosting</span></a>
-              <a class="svc-nav-link" href="#svc-03"><span class="svc-nav-dash"></span><span>03 UI/UX Design
-                  Systems</span></a>
-              <a class="svc-nav-link" href="#svc-04"><span class="svc-nav-dash"></span><span>04 Branding &amp;
-                  Identity</span></a>
-              <a class="svc-nav-link" href="#svc-05"><span class="svc-nav-dash"></span><span>05 Video &amp;
-                  Content</span></a>
-              <a class="svc-nav-link" href="#svc-06"><span class="svc-nav-dash"></span><span>06 Motion &amp; 3D
-                  Web</span></a>
-            </nav>
+            <!-- Icon, Counter & Title -->
+            <div class="svc-sidebar-info">
+              <div class="svc-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <div class="svc-sidebar-counter">01 / 06</div>
+              <h2 class="svc-sidebar-title">Web Design &amp; Dev</h2>
+            </div>
           </div>
-        </aside>
 
-        <!-- Compact Index Nav -->
-        <nav class="svc-nav">
-          <a class="svc-nav-link is-active" href="#svc-01"><span class="svc-nav-dash"></span><span>Web Design &amp;
-              Dev</span></a>
-          <a class="svc-nav-link" href="#svc-02"><span class="svc-nav-dash"></span><span>Site Care &amp;
-              Hosting</span></a>
-          <a class="svc-nav-link" href="#svc-03"><span class="svc-nav-dash"></span><span>UI/UX Design Systems</span></a>
-          <a class="svc-nav-link" href="#svc-04"><span class="svc-nav-dash"></span><span>Branding &amp;
-              Identity</span></a>
-          <a class="svc-nav-link" href="#svc-05"><span class="svc-nav-dash"></span><span>Video &amp; Content</span></a>
-          <a class="svc-nav-link" href="#svc-06"><span class="svc-nav-dash"></span><span>Motion &amp; 3D Web</span></a>
-        </nav>
-      </div>
+          <!-- Compact Index Nav -->
+          <nav class="svc-nav">
+            <a class="svc-nav-link is-active" href="#svc-01"><span class="svc-nav-dash"></span><span>Web Design &amp; Dev</span></a>
+            <a class="svc-nav-link" href="#svc-02"><span class="svc-nav-dash"></span><span>Site Care &amp; Hosting</span></a>
+            <a class="svc-nav-link" href="#svc-03"><span class="svc-nav-dash"></span><span>UI/UX Design Systems</span></a>
+            <a class="svc-nav-link" href="#svc-04"><span class="svc-nav-dash"></span><span>Branding &amp; Identity</span></a>
+            <a class="svc-nav-link" href="#svc-05"><span class="svc-nav-dash"></span><span>Video &amp; Content</span></a>
+            <a class="svc-nav-link" href="#svc-06"><span class="svc-nav-dash"></span><span>Motion &amp; 3D Web</span></a>
+          </nav>
+        </div>
       </aside>
 
-      <!-- 01 — Web Design & Dev -->
-      <article class="svc-card is-active" id="svc-01">
-        <div class="svc-card-header">
-          <span class="svc-card-num">01 / 06</span>
-          <h2 class="svc-card-title">Web Design &amp; Dev</h2>
-          <p class="svc-card-lead">Custom websites and web apps built on modern frameworks — engineered for
-            sub-second speed and conversion.</p>
-        </div>
+      <!-- RIGHT COLUMN: 6 VERTICALLY STACKED CARDS -->
+      <div class="svc-cards">
 
         <!-- 01 — Web Design & Dev -->
         <article class="svc-card is-active" id="svc-01">
@@ -307,6 +261,32 @@
                   <div class="svc-browser-dot"></div>
                   <div class="svc-browser-dot"></div>
                 </div>
+                <div class="svc-browser-video-wrap">
+                  <video class="svc-preview-video" src="assets/videos/cyberrange-ctf-preview.mp4" muted loop playsinline></video>
+                </div>
+              </div>
+            </div>
+            <div class="svc-media-caption">
+              <span>ARCHITECTURE</span>
+              <span>Next.js · Astro · Edge</span>
+            </div>
+          </div>
+
+          <div class="svc-card-body">
+            <div class="svc-card-mobile-head">
+              <span class="svc-card-num">01 / 06</span>
+              <h2 class="svc-card-title">Web Design &amp; Dev</h2>
+            </div>
+
+            <p class="svc-card-lead">Custom websites and web apps built on modern frameworks — engineered for sub-second speed and conversion.</p>
+
+            <div class="svc-included-section">
+              <h3 class="svc-included-heading">What's Included:</h3>
+              <div class="svc-included-grid">
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Mobile-First Responsive Builds</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>95+ PageSpeed &amp; Vitals</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Modern Edge Deployment</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Full Git Code Handoff</span></div>
               </div>
             </div>
 
@@ -325,58 +305,18 @@
               </div>
             </div>
 
-            <div class="svc-card-body">
-              <div class="svc-card-mobile-head">
-                <span class="svc-card-num">01 / 06</span>
-                <h2 class="svc-card-title">Web Design &amp; Dev</h2>
+            <div class="svc-actions">
+              <div class="svc-action-btns">
+                <button type="button" class="pill-btn pill-btn-outline" onclick="window.openRequestModal({ plan: { id: 'website', name: 'Web Design & Dev', price: 'Starting from ₹7,999 / $100', currency: 'INR' } })">
+                  <span class="pill-inner">Start This Project +</span>
+                </button>
+                <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20need%20Web%20Design%20%26%20Dev" target="_blank" rel="noopener noreferrer" class="svc-wa-link">
+                  Contact on WhatsApp
+                </a>
               </div>
-
-              <p class="svc-card-lead">Custom websites and web apps built on modern frameworks — engineered for
-                sub-second speed and conversion.</p>
-
-              <div class="svc-included-section">
-                <h3 class="svc-included-heading">What's Included:</h3>
-                <div class="svc-included-grid">
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Mobile-First Responsive
-                      Builds</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>95+ PageSpeed &amp;
-                      Vitals</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Modern Edge
-                      Deployment</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Full Git Code
-                      Handoff</span></div>
-                </div>
-              </div>
-
-              <div class="svc-metrics-strip">
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">95+</span>
-                  <span class="svc-metric-lbl">PageSpeed Target</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">&lt; 1.0s</span>
-                  <span class="svc-metric-lbl">First Contentful Paint</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">100%</span>
-                  <span class="svc-metric-lbl">Code Ownership</span>
-                </div>
-              </div>
-
-              <div class="svc-actions">
-                <div class="svc-action-btns">
-                  <button type="button" class="pill-btn pill-btn-outline"
-                    onclick="window.openRequestModal({ plan: { id: 'website', name: 'Web Design & Dev', price: 'Starting from ₹7,999 / $100', currency: 'INR' } })">
-                    <span class="pill-inner">Start This Project +</span>
-                  </button>
-                  <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20need%20Web%20Design%20%26%20Dev"
-                    target="_blank" rel="noopener noreferrer" class="svc-wa-link">
-                    Contact on WhatsApp
-                  </a>
-                </div>
-                <div class="svc-price-meta">Starting from<strong>₹7,999 / $100</strong></div>
-              </div>
+              <div class="svc-price-meta">Starting from<strong>₹7,999 / $100</strong></div>
             </div>
+          </div>
         </article>
 
         <!-- 02 — Site Care & Hosting -->
@@ -384,9 +324,7 @@
           <div class="svc-media-card">
             <div class="svc-media-top">
               <span class="svc-badge-copper">Best Value<span class="svc-hide-mobile"> · $10/mo</span></span>
-              <span
-                style="font-family: var(--font-mono); font-size: 0.7rem; color: #10b981; display:flex; align-items:center; gap:0.35rem;"><span
-                  class="svc-pulse-dot"></span>LIVE</span>
+              <span style="font-family: var(--font-mono); font-size: 0.7rem; color: #10b981; display:flex; align-items:center; gap:0.35rem;"><span class="svc-pulse-dot"></span>LIVE</span>
             </div>
             <div class="svc-media-stage">
               <div class="svc-telemetry-grid">
@@ -394,67 +332,71 @@
                   <span class="svc-telemetry-lbl"><span class="svc-pulse-dot"></span>24/7 Uptime &amp; TLS</span>
                   <span class="svc-telemetry-val">99.99%</span>
                 </div>
-                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Weekly Encrypted
-                    Backups</span></div>
-                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>4-Hour Security
-                    Patching</span></div>
-                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Monthly Tweaks &amp;
-                    Audits</span></div>
+                <div class="svc-telemetry-box">
+                  <span class="svc-telemetry-lbl">Security Patch SLA</span>
+                  <span class="svc-telemetry-val">&lt; 4 hrs</span>
+                </div>
+                <div class="svc-telemetry-box">
+                  <span class="svc-telemetry-lbl">Off-Site Backup</span>
+                  <span class="svc-telemetry-val">WEEKLY</span>
+                </div>
+                <div class="svc-telemetry-box">
+                  <span class="svc-telemetry-lbl">Included Dev Tweaks</span>
+                  <span class="svc-telemetry-val">2 hrs/mo</span>
+                </div>
+              </div>
+            </div>
+            <div class="svc-media-caption">
+              <span>RETAINER</span>
+              <span>Hosting · SSL · Speed Audits</span>
+            </div>
+          </div>
+
+          <div class="svc-card-body">
+            <div class="svc-card-mobile-head">
+              <span class="svc-card-num">02 / 06</span>
+              <h2 class="svc-card-title">Site Care &amp; Hosting</h2>
+            </div>
+
+            <p class="svc-card-lead">Hands-off reliability: we handle hosting, backups, and security patches under our <span class="svc-hide-mobile">$10/mo </span>Active Care plan.</p>
+
+            <div class="svc-included-section">
+              <h3 class="svc-included-heading">What's Included:</h3>
+              <div class="svc-included-grid">
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>24/7 Uptime &amp; SSL</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Weekly Encrypted Backups</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>4-Hour Security Patching</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Monthly Tweaks &amp; Audits</span></div>
               </div>
             </div>
 
-            <div class="svc-card-body">
-              <div class="svc-card-mobile-head">
-                <span class="svc-card-num">02 / 06</span>
-                <h2 class="svc-card-title">Site Care &amp; Hosting</h2>
+            <div class="svc-metrics-strip">
+              <div class="svc-metric-col">
+                <span class="svc-metric-val">99.99%</span>
+                <span class="svc-metric-lbl">Uptime Monitoring</span>
               </div>
-
-              <p class="svc-card-lead">Hands-off reliability: we handle hosting, backups, and security patches under our
-                <span class="svc-hide-mobile">$10/mo </span>Active Care plan.
-              </p>
-
-              <div class="svc-included-section">
-                <h3 class="svc-included-heading">What's Included:</h3>
-                <div class="svc-included-grid">
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>24/7 Uptime &amp;
-                      SSL</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Weekly Encrypted
-                      Backups</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>4-Hour Security
-                      Patching</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Monthly Tweaks &amp;
-                      Audits</span></div>
-                </div>
+              <div class="svc-metric-col">
+                <span class="svc-metric-val">&lt; 4 hrs</span>
+                <span class="svc-metric-lbl">Security Patching</span>
               </div>
-
-              <div class="svc-metrics-strip">
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">99.99%</span>
-                  <span class="svc-metric-lbl">Uptime Monitoring</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">&lt; 4 hrs</span>
-                  <span class="svc-metric-lbl">Security Patching</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">2 hrs</span>
-                  <span class="svc-metric-lbl">Monthly Dev Time</span>
-                </div>
-              </div>
-
-              <div class="svc-actions">
-                <div class="svc-action-btns">
-                  <a href="/pricing" class="pill-btn pill-btn-outline">
-                    <span class="pill-inner">View Care Plans +</span>
-                  </a>
-                  <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20am%20interested%20in%20Site%20Care%20%26%20Hosting"
-                    target="_blank" rel="noopener noreferrer" class="svc-wa-link">
-                    Contact on WhatsApp
-                  </a>
-                </div>
-                <div class="svc-price-meta">Active Care<strong>₹799 / $10 mo</strong></div>
+              <div class="svc-metric-col">
+                <span class="svc-metric-val">2 hrs</span>
+                <span class="svc-metric-lbl">Monthly Dev Time</span>
               </div>
             </div>
+
+            <div class="svc-actions">
+              <div class="svc-action-btns">
+                <a href="/pricing" class="pill-btn pill-btn-outline">
+                  <span class="pill-inner">View Care Plans +</span>
+                </a>
+                <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20am%20interested%20in%20Site%20Care%20%26%20Hosting" target="_blank" rel="noopener noreferrer" class="svc-wa-link">
+                  Contact on WhatsApp
+                </a>
+              </div>
+              <div class="svc-price-meta">Active Care<strong>₹799 / $10 mo</strong></div>
+            </div>
+          </div>
         </article>
 
         <!-- 03 — UI/UX Design Systems -->
@@ -475,20 +417,47 @@
                     <div class="svc-swatch-box" style="background:#ffffff;"></div>
                     <span class="svc-swatch-code">#ffffff</span>
                   </div>
-                  <div class="svc-token-specs">
-                    <div class="svc-token-spec-row"><span>radius-xl</span><span>24px · 1.5rem</span></div>
-                    <div class="svc-token-spec-row"><span>motion-spring</span><span>cubic(0.16, 1, 0.3, 1)</span></div>
-                    <div class="svc-token-spec-row"><span>type-scale</span><span>Onest · JetBrains Mono</span></div>
+                  <div class="svc-swatch-card">
+                    <div class="svc-swatch-box" style="background:#090a0c;"></div>
+                    <span class="svc-swatch-code">#090a0c</span>
+                  </div>
+                  <div class="svc-swatch-card">
+                    <div class="svc-swatch-box" style="background:#cf8047;"></div>
+                    <span class="svc-swatch-code">#cf8047</span>
+                  </div>
+                  <div class="svc-swatch-card">
+                    <div class="svc-swatch-box" style="background:#F4ECDE;"></div>
+                    <span class="svc-swatch-code">#F4ECDE</span>
                   </div>
                 </div>
                 <div class="svc-token-specs">
-                  <div class="svc-token-spec-row"><span>Variables &amp; Auto-Layout</span><span>FIGMA TOKENS</span>
-                  </div>
+                  <div class="svc-token-spec-row"><span>Variables &amp; Auto-Layout</span><span>FIGMA TOKENS</span></div>
                   <div class="svc-token-spec-row"><span>Motion Curve Spec</span><span>--ease-out</span></div>
                   <div class="svc-token-spec-row"><span>Prototype Fidelity</span><span>INTERACTIVE</span></div>
                 </div>
-                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Interactive Clickable
-                    Prototypes</span></div>
+              </div>
+            </div>
+            <div class="svc-media-caption">
+              <span>PRODUCT DESIGN</span>
+              <span>Figma Tokens · Prototypes</span>
+            </div>
+          </div>
+
+          <div class="svc-card-body">
+            <div class="svc-card-mobile-head">
+              <span class="svc-card-num">03 / 06</span>
+              <h2 class="svc-card-title">UI/UX Design Systems</h2>
+            </div>
+
+            <p class="svc-card-lead">Scalable design systems and conversion flows that turn complex product logic into effortless user experiences.</p>
+
+            <div class="svc-included-section">
+              <h3 class="svc-included-heading">What's Included:</h3>
+              <div class="svc-included-grid">
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Figma Component Tokens</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Cross-Device User Flows</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Tactile Motion Specs</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Interactive Clickable Prototypes</span></div>
               </div>
             </div>
 
@@ -507,58 +476,18 @@
               </div>
             </div>
 
-            <div class="svc-card-body">
-              <div class="svc-card-mobile-head">
-                <span class="svc-card-num">03 / 06</span>
-                <h2 class="svc-card-title">UI/UX Design Systems</h2>
+            <div class="svc-actions">
+              <div class="svc-action-btns">
+                <button type="button" class="pill-btn pill-btn-outline" onclick="window.openRequestModal({ plan: { id: 'ui-ux', name: 'UI/UX Design Systems', price: 'Custom Quote', currency: 'USD' } })">
+                  <span class="pill-inner">Start This Project +</span>
+                </button>
+                <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20need%20UI%2FUX%20Design%20Systems" target="_blank" rel="noopener noreferrer" class="svc-wa-link">
+                  Contact on WhatsApp
+                </a>
               </div>
-
-              <p class="svc-card-lead">Scalable design systems and conversion flows that turn complex product logic into
-                effortless user experiences.</p>
-
-              <div class="svc-included-section">
-                <h3 class="svc-included-heading">What's Included:</h3>
-                <div class="svc-included-grid">
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Figma Component
-                      Tokens</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Cross-Device User
-                      Flows</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Tactile Motion
-                      Specs</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Interactive Clickable
-                      Prototypes</span></div>
-                </div>
-              </div>
-
-              <div class="svc-metrics-strip">
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">3</span>
-                  <span class="svc-metric-lbl">Device Breakpoints</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">2 wks</span>
-                  <span class="svc-metric-lbl">Sprint Cadence</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">100%</span>
-                  <span class="svc-metric-lbl">Figma Source Handoff</span>
-                </div>
-              </div>
-
-              <div class="svc-actions">
-                <div class="svc-action-btns">
-                  <button type="button" class="pill-btn pill-btn-outline"
-                    onclick="window.openRequestModal({ plan: { id: 'ui-ux', name: 'UI/UX Design Systems', price: 'Custom Quote', currency: 'USD' } })">
-                    <span class="pill-inner">Start This Project +</span>
-                  </button>
-                  <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20need%20UI%2FUX%20Design%20Systems"
-                    target="_blank" rel="noopener noreferrer" class="svc-wa-link">
-                    Contact on WhatsApp
-                  </a>
-                </div>
-                <div class="svc-price-meta">Engagement<strong>Sprint / Custom</strong></div>
-              </div>
+              <div class="svc-price-meta">Engagement<strong>Sprint / Custom</strong></div>
             </div>
+          </div>
         </article>
 
         <!-- 04 — Branding & Identity -->
@@ -571,12 +500,36 @@
             <div class="svc-media-stage">
               <div class="svc-identity-specimen">
                 <div class="svc-mark-hero">
-                  <svg viewBox="0 0 190 214" role="img" aria-label="HeisenWorks Mark">
-                    <use href="assets/images/logos/heisenworks-mark.svg#hw-mark" fill="#cf8047"></use>
-                  </svg>
+                  <svg viewBox="0 0 190 214" role="img" aria-label="HeisenWorks Mark"><use href="assets/images/logos/heisenworks-mark.svg#hw-mark" fill="#cf8047"></use></svg>
                 </div>
-                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Complete Brand
-                    Guidelines</span></div>
+                <div class="svc-identity-type-row">
+                  <div><span>Master Vector Mark</span><span>190×214 SVG</span></div>
+                  <div><span>Primary Typeface</span><span>Onest Display 700</span></div>
+                  <div><span>Technical Mono</span><span>JetBrains Mono 500</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="svc-media-caption">
+              <span>BRAND SYSTEM</span>
+              <span>SVG Lockups · Guidelines</span>
+            </div>
+          </div>
+
+          <div class="svc-card-body">
+            <div class="svc-card-mobile-head">
+              <span class="svc-card-num">04 / 06</span>
+              <h2 class="svc-card-title">Branding &amp; Identity</h2>
+            </div>
+
+            <p class="svc-card-lead">Sharp visual identities, geometric logomarks, and cohesive brand systems built to stand out from templates.</p>
+
+            <div class="svc-included-section">
+              <h3 class="svc-included-heading">What's Included:</h3>
+              <div class="svc-included-grid">
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Vector SVG Master Marks</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Curated Type &amp; Palette</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Social &amp; App Kits</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Complete Brand Guidelines</span></div>
               </div>
             </div>
 
@@ -595,58 +548,18 @@
               </div>
             </div>
 
-            <div class="svc-card-body">
-              <div class="svc-card-mobile-head">
-                <span class="svc-card-num">04 / 06</span>
-                <h2 class="svc-card-title">Branding &amp; Identity</h2>
+            <div class="svc-actions">
+              <div class="svc-action-btns">
+                <button type="button" class="pill-btn pill-btn-outline" onclick="window.openRequestModal({ plan: { id: 'branding', name: 'Branding & Identity', price: 'Starting from ₹1,699 / $20', currency: 'INR' } })">
+                  <span class="pill-inner">Start This Project +</span>
+                </button>
+                <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20need%20Branding%20%26%20Identity" target="_blank" rel="noopener noreferrer" class="svc-wa-link">
+                  Contact on WhatsApp
+                </a>
               </div>
-
-              <p class="svc-card-lead">Sharp visual identities, geometric logomarks, and cohesive brand systems built to
-                stand out from templates.</p>
-
-              <div class="svc-included-section">
-                <h3 class="svc-included-heading">What's Included:</h3>
-                <div class="svc-included-grid">
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Vector SVG Master
-                      Marks</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Curated Type &amp;
-                      Palette</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Social &amp; App
-                      Kits</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Complete Brand
-                      Guidelines</span></div>
-                </div>
-              </div>
-
-              <div class="svc-metrics-strip">
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">3+</span>
-                  <span class="svc-metric-lbl">Lockup Variants</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">SVG</span>
-                  <span class="svc-metric-lbl">Vector Precision</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">Full IP</span>
-                  <span class="svc-metric-lbl">Commercial Rights</span>
-                </div>
-              </div>
-
-              <div class="svc-actions">
-                <div class="svc-action-btns">
-                  <button type="button" class="pill-btn pill-btn-outline"
-                    onclick="window.openRequestModal({ plan: { id: 'branding', name: 'Branding & Identity', price: 'Starting from ₹1,699 / $20', currency: 'INR' } })">
-                    <span class="pill-inner">Start This Project +</span>
-                  </button>
-                  <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20need%20Branding%20%26%20Identity"
-                    target="_blank" rel="noopener noreferrer" class="svc-wa-link">
-                    Contact on WhatsApp
-                  </a>
-                </div>
-                <div class="svc-price-meta">Graphics from<strong>₹1,699 / $20</strong></div>
-              </div>
+              <div class="svc-price-meta">Graphics from<strong>₹1,699 / $20</strong></div>
             </div>
+          </div>
         </article>
 
         <!-- 05 — Video & Content -->
@@ -662,61 +575,65 @@
                   <span>00:00:24:18</span>
                   <span>4K UHD · 60FPS · ProRes</span>
                 </div>
+                <div class="svc-timeline-tracks">
+                  <div class="svc-timeline-playhead"></div>
+                  <div class="svc-track-row"><div class="svc-clip-bar svc-clip-v1">V1 · 4K Master Video</div></div>
+                  <div class="svc-track-row"><div class="svc-clip-bar svc-clip-hud">G1 · Kinetic HUD Overlay</div></div>
+                  <div class="svc-track-row"><div class="svc-clip-bar svc-clip-a1">A1 · Sound Design &amp; SFX</div></div>
+                </div>
+              </div>
+            </div>
+            <div class="svc-media-caption">
+              <span>STORYTELLING</span>
+              <span>4K Master · Kinetic HUD</span>
+            </div>
+          </div>
+
+          <div class="svc-card-body">
+            <div class="svc-card-mobile-head">
+              <span class="svc-card-num">05 / 06</span>
+              <h2 class="svc-card-title">Video &amp; Content</h2>
+            </div>
+
+            <p class="svc-card-lead">Cinematic product launch reels and software walkthroughs crafted for founder pitches and social momentum.</p>
+
+            <div class="svc-included-section">
+              <h3 class="svc-included-heading">What's Included:</h3>
+              <div class="svc-included-grid">
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>4K Mastered Audio Cuts</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>16:9 &amp; Reels Formats</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Kinetic HUD Motion Overlays</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Fast Scoped Revisions</span></div>
               </div>
             </div>
 
-            <div class="svc-card-body">
-              <div class="svc-card-mobile-head">
-                <span class="svc-card-num">05 / 06</span>
-                <h2 class="svc-card-title">Video &amp; Content</h2>
+            <div class="svc-metrics-strip">
+              <div class="svc-metric-col">
+                <span class="svc-metric-val">4K</span>
+                <span class="svc-metric-lbl">Master Delivery</span>
               </div>
-
-              <p class="svc-card-lead">Cinematic product launch reels and software walkthroughs crafted for founder
-                pitches and social momentum.</p>
-
-              <div class="svc-included-section">
-                <h3 class="svc-included-heading">What's Included:</h3>
-                <div class="svc-included-grid">
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>4K Mastered Audio
-                      Cuts</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>16:9 &amp; Reels
-                      Formats</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Kinetic HUD Motion
-                      Overlays</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Fast Scoped
-                      Revisions</span></div>
-                </div>
+              <div class="svc-metric-col">
+                <span class="svc-metric-val">16:9 / 9:16</span>
+                <span class="svc-metric-lbl">Multi-Format Cuts</span>
               </div>
-
-              <div class="svc-metrics-strip">
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">4K</span>
-                  <span class="svc-metric-lbl">Master Delivery</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">16:9 / 9:16</span>
-                  <span class="svc-metric-lbl">Multi-Format Cuts</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">60fps</span>
-                  <span class="svc-metric-lbl">Smooth Capture</span>
-                </div>
-              </div>
-
-              <div class="svc-actions">
-                <div class="svc-action-btns">
-                  <button type="button" class="pill-btn pill-btn-outline"
-                    onclick="window.openRequestModal({ plan: { id: 'video', name: 'Video & Content', price: 'Custom quote', currency: 'USD' } })">
-                    <span class="pill-inner">Start This Project +</span>
-                  </button>
-                  <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20need%20Video%20Editing%20%26%20Content"
-                    target="_blank" rel="noopener noreferrer" class="svc-wa-link">
-                    Contact on WhatsApp
-                  </a>
-                </div>
-                <div class="svc-price-meta">Pricing<strong>Custom quote</strong></div>
+              <div class="svc-metric-col">
+                <span class="svc-metric-val">60fps</span>
+                <span class="svc-metric-lbl">Smooth Capture</span>
               </div>
             </div>
+
+            <div class="svc-actions">
+              <div class="svc-action-btns">
+                <button type="button" class="pill-btn pill-btn-outline" onclick="window.openRequestModal({ plan: { id: 'video', name: 'Video & Content', price: 'Custom quote', currency: 'USD' } })">
+                  <span class="pill-inner">Start This Project +</span>
+                </button>
+                <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20need%20Video%20Editing%20%26%20Content" target="_blank" rel="noopener noreferrer" class="svc-wa-link">
+                  Contact on WhatsApp
+                </a>
+              </div>
+              <div class="svc-price-meta">Pricing<strong>Custom quote</strong></div>
+            </div>
+          </div>
         </article>
 
         <!-- 06 — Motion & 3D Web -->
@@ -733,285 +650,257 @@
                   <div class="svc-browser-dot"></div>
                   <div class="svc-browser-dot"></div>
                 </div>
+                <div class="svc-browser-video-wrap">
+                  <video class="svc-preview-video" src="assets/videos/flywire-neural-preview.mp4" muted loop playsinline></video>
+                </div>
               </div>
-              <div class="svc-media-caption">
-                <span>INTERACTIVE 3D</span>
-                <span>Three.js · Shaders · WebGL 2</span>
+            </div>
+            <div class="svc-media-caption">
+              <span>INTERACTIVE 3D</span>
+              <span>Three.js · Shaders · WebGL 2</span>
+            </div>
+          </div>
+
+          <div class="svc-card-body">
+            <div class="svc-card-mobile-head">
+              <span class="svc-card-num">06 / 06</span>
+              <h2 class="svc-card-title">Motion &amp; 3D Web</h2>
+            </div>
+
+            <p class="svc-card-lead">Hardware-accelerated Three.js scenes and fluid micro-interactions tuned to stay silky at 60fps.</p>
+
+            <div class="svc-included-section">
+              <h3 class="svc-included-heading">What's Included:</h3>
+              <div class="svc-included-grid">
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>60fps WebGL &amp; Shaders</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Lightweight MP4/WebM Loops</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Reduced-Motion Safe Fallbacks</span></div>
+                <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Scroll &amp; Cursor Physics</span></div>
               </div>
             </div>
 
-            <div class="svc-card-body">
-              <div class="svc-card-mobile-head">
-                <span class="svc-card-num">06 / 06</span>
-                <h2 class="svc-card-title">Motion &amp; 3D Web</h2>
+            <div class="svc-metrics-strip">
+              <div class="svc-metric-col">
+                <span class="svc-metric-val">60fps</span>
+                <span class="svc-metric-lbl">Render Budget</span>
               </div>
-
-              <p class="svc-card-lead">Hardware-accelerated Three.js scenes and fluid micro-interactions tuned to stay
-                silky at 60fps.</p>
-
-              <div class="svc-included-section">
-                <h3 class="svc-included-heading">What's Included:</h3>
-                <div class="svc-included-grid">
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>60fps WebGL &amp;
-                      Shaders</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Lightweight MP4/WebM
-                      Loops</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Reduced-Motion Safe
-                      Fallbacks</span></div>
-                  <div class="svc-included-item"><span class="svc-copper-bullet"></span><span>Scroll &amp; Cursor
-                      Physics</span></div>
-                </div>
+              <div class="svc-metric-col">
+                <span class="svc-metric-val">GPU</span>
+                <span class="svc-metric-lbl">Composited Motion</span>
               </div>
-
-              <div class="svc-metrics-strip">
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">60fps</span>
-                  <span class="svc-metric-lbl">Render Budget</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">GPU</span>
-                  <span class="svc-metric-lbl">Composited Motion</span>
-                </div>
-                <div class="svc-metric-col">
-                  <span class="svc-metric-val">A11y</span>
-                  <span class="svc-metric-lbl">Reduced-Motion Safe</span>
-                </div>
-              </div>
-
-              <div class="svc-actions">
-                <div class="svc-action-btns">
-                  <button type="button" class="pill-btn pill-btn-outline"
-                    onclick="window.openRequestModal({ plan: { id: '3d-web', name: 'Motion & 3D Web', price: 'Custom quote', currency: 'USD' } })">
-                    <span class="pill-inner">Start This Project +</span>
-                  </button>
-                  <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20need%20Motion%20%26%203D%20Web"
-                    target="_blank" rel="noopener noreferrer" class="svc-wa-link">
-                    Contact on WhatsApp
-                  </a>
-                </div>
-                <div class="svc-price-meta">Pricing<strong>Custom quote</strong></div>
+              <div class="svc-metric-col">
+                <span class="svc-metric-val">A11y</span>
+                <span class="svc-metric-lbl">Reduced-Motion Safe</span>
               </div>
             </div>
+
+            <div class="svc-actions">
+              <div class="svc-action-btns">
+                <button type="button" class="pill-btn pill-btn-outline" onclick="window.openRequestModal({ plan: { id: '3d-web', name: 'Motion & 3D Web', price: 'Custom quote', currency: 'USD' } })">
+                  <span class="pill-inner">Start This Project +</span>
+                </button>
+                <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20need%20Motion%20%26%203D%20Web" target="_blank" rel="noopener noreferrer" class="svc-wa-link">
+                  Contact on WhatsApp
+                </a>
+              </div>
+              <div class="svc-price-meta">Pricing<strong>Custom quote</strong></div>
+            </div>
+          </div>
         </article>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- [ HOW IT WORKS ] SECTION (.svc-process, >= 768px only, hidden <= 767px) -->
+  <section class="svc-process" aria-labelledby="how-it-works-title">
+    <div class="svc-process-inner">
+      <div class="svc-process-head">
+        <div class="svc-process-tag">[ HOW IT WORKS ]</div>
+        <h2 class="svc-process-h2" id="how-it-works-title">A Frictionless 4-Step Engineering Sprint</h2>
+        <p class="svc-process-lead">From initial alignment to ongoing care, you get predictable milestones, direct engineer access, and zero surprise invoices.</p>
+      </div>
+
+      <div class="svc-process-grid">
+        <div class="svc-process-card">
+          <span class="svc-process-num">01</span>
+          <h3 class="svc-process-title">Alignment Call</h3>
+          <p class="svc-process-desc">Direct technical roadmap session with our lead engineers. We dissect scope, architecture, constraints, and delivery goals.</p>
         </div>
-        </div>
-    </section>
 
-    <!-- [ HOW IT WORKS ] SECTION (.svc-process, >= 768px only, hidden <= 767px) -->
-    <section class="svc-process" aria-labelledby="how-it-works-title">
-      <div class="svc-process-inner">
-        <div class="svc-process-head">
-          <div class="svc-process-tag">[ HOW IT WORKS ]</div>
-          <h2 class="svc-process-h2" id="how-it-works-title">A Frictionless 4-Step Engineering Sprint</h2>
-          <p class="svc-process-lead">From initial alignment to ongoing care, you get predictable milestones, direct
-            engineer access, and zero surprise invoices.</p>
+        <div class="svc-process-card">
+          <span class="svc-process-num">02</span>
+          <h3 class="svc-process-title">Fixed-Scope Quote</h3>
+          <p class="svc-process-desc">Within 24 hours, you receive a transparent fixed milestone proposal with guaranteed timelines, deliverable breakdowns, and clean terms.</p>
         </div>
 
-        <div class="svc-process-grid">
-          <div class="svc-process-card">
-            <span class="svc-process-num">01</span>
-            <h3 class="svc-process-title">Alignment Call</h3>
-            <p class="svc-process-desc">Direct technical roadmap session with our lead engineers. We dissect scope,
-              architecture, constraints, and delivery goals.</p>
-          </div>
+        <div class="svc-process-card">
+          <span class="svc-process-num">03</span>
+          <h3 class="svc-process-title">Build &amp; Weekly Demos</h3>
+          <p class="svc-process-desc">Rapid iterative sprint execution. Test interactive previews every week on real staging environments with direct developer feedback loops.</p>
+        </div>
 
-          <div class="svc-process-card">
-            <span class="svc-process-num">02</span>
-            <h3 class="svc-process-title">Fixed-Scope Quote</h3>
-            <p class="svc-process-desc">Within 24 hours, you receive a transparent fixed milestone proposal with
-              guaranteed timelines, deliverable breakdowns, and clean terms.</p>
-          </div>
-
-          <div class="svc-process-card">
-            <span class="svc-process-num">03</span>
-            <h3 class="svc-process-title">Build &amp; Weekly Demos</h3>
-            <p class="svc-process-desc">Rapid iterative sprint execution. Test interactive previews every week on real
-              staging environments with direct developer feedback loops.</p>
-          </div>
-
-          <div class="svc-process-card">
-            <span class="svc-process-num">04</span>
-            <h3 class="svc-process-title">Handoff &amp; Active Care</h3>
-            <p class="svc-process-desc">Complete Git code and IP transfer at launch, transitioning smoothly into 24/7
-              uptime monitoring and monthly engineering care.</p>
-          </div>
+        <div class="svc-process-card">
+          <span class="svc-process-num">04</span>
+          <h3 class="svc-process-title">Handoff &amp; Active Care</h3>
+          <p class="svc-process-desc">Complete Git code and IP transfer at launch, transitioning smoothly into 24/7 uptime monitoring and monthly engineering care.</p>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
+</main>
 
-  <!-- GLOBAL INQUIRY MODAL -->
-  <div id="request-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Start a project request">
-    <div class="modal-panel" onclick="event.stopPropagation()">
-      <button class="modal-close-btn" onclick="window.closeRequestModal()" aria-label="Close modal">
-        <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-          stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 4l16 16M20 4 4 20" />
-        </svg>
+<!-- GLOBAL INQUIRY MODAL -->
+<div id="request-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Start a project request">
+  <div class="modal-panel" onclick="event.stopPropagation()">
+    <button class="modal-close-btn" onclick="window.closeRequestModal()" aria-label="Close modal">
+      <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4l16 16M20 4 4 20" />
+      </svg>
+    </button>
+
+    <div id="modal-form-state">
+      <div class="modal-header">
+        <div class="eyebrow eyebrow-dark" style="margin-bottom:0.75rem;">Start a project</div>
+        <h2 class="modal-h2">Tell us what you're building.</h2>
+      </div>
+
+      <div id="modal-error-banner" class="modal-error-banner" style="display:none;" role="alert">
+        <strong>Something went wrong connecting to the dispatch service.</strong>
+        <p style="margin-top:0.35rem;">Please message us directly so your project inquiry is never lost:</p>
+        <div style="margin-top:0.5rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
+          <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20tried%20submitting%20an%20inquiry%20via%20the%20website" target="_blank" rel="noopener noreferrer">WhatsApp: +91 91860 61401</a>
+          <span>·</span>
+          <a href="mailto:info@heisenworks.in?subject=Project%20Inquiry%20from%20Website">Email: info@heisenworks.in</a>
+        </div>
+      </div>
+
+      <form class="modal-form" id="project-request-form">
+        <input type="text" name="_hp_verify" id="req-hp" style="display:none" tabindex="-1" autocomplete="off" />
+        <div class="form-field">
+          <label class="form-label" for="req-name">Name</label>
+          <input type="text" id="req-name" name="name" autocomplete="name" class="form-input" placeholder="Your name" required />
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="req-email">Email</label>
+          <input type="email" id="req-email" name="email" autocomplete="email" spellcheck="false" class="form-input" placeholder="you@company.com" required />
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="req-project">Project Details</label>
+          <textarea id="req-project" name="project" autocomplete="off" rows="4" class="form-textarea" placeholder="A few words about your scope, timeline, and goals." required></textarea>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-top:1.5rem;">
+          <span style="font-size:0.8125rem; color:#64748b;">We reply within one business day.</span>
+          <button type="submit" class="pill-btn pill-btn-dark" id="modal-submit-btn">
+            <span class="pill-inner">
+              <span id="modal-submit-text">Send request</span>
+              <span class="pill-badge">→</span>
+            </span>
+          </button>
+        </div>
+        <p class="form-privacy-note">We treat your data confidentially under the DPDP Act 2023. No spam, ever. Read our <a href="/privacy" target="_blank">Privacy Policy</a>.</p>
+      </form>
+    </div>
+
+    <div id="modal-success-state" class="modal-success">
+      <div class="success-icon-badge">
+        <img src="assets/images/logos/heisenworks-logo-amber.png" alt="Success" width="36" height="36" style="width:2.25rem; height:2.25rem; object-fit:contain" loading="lazy" decoding="async" />
+      </div>
+      <h2 class="modal-h2" style="font-size:1.6rem;">Request Received</h2>
+      <p style="color:#64748b; font-size:0.95rem; margin-top:0.5rem; max-width:360px;">
+        Thanks for reaching out! Our team will review your project details and get back to you within one business day.
+      </p>
+      <button type="button" class="pill-btn pill-btn-dark" style="margin-top:1.5rem;" onclick="window.closeRequestModal()">
+        <span class="pill-inner">Close</span>
       </button>
+    </div>
+  </div>
+</div>
 
-      <div id="modal-form-state">
-        <div class="modal-header">
-          <div class="eyebrow eyebrow-dark" style="margin-bottom:0.75rem;">Start a project</div>
-          <h2 class="modal-h2">Tell us what you're building.</h2>
-        </div>
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20am%20interested%20in%20discussing%20a%20project"
+   target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" aria-label="Chat with HeisenWorks on WhatsApp">
+  <svg class="floating-whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.42 0-2.82-.37-4.06-1.07l-.29-.17-3.12.82.83-3.04-.19-.31a8.196 8.196 0 0 1-1.26-4.47c0-4.54 3.7-8.24 8.24-8.24zm4.52 11.64c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.41-1.75-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.49-.4-.42-.56-.43h-.47c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08 0 1.23.89 2.42 1.02 2.59.13.17 1.76 2.68 4.26 3.76.6.26 1.06.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.12-.23-.19-.48-.31z" />
+  </svg>
+  <span class="whatsapp-pulse-dot"></span>
+  <span class="whatsapp-text">Chat on WhatsApp</span>
+</a>
 
-        <div id="modal-error-banner" class="modal-error-banner" style="display:none;" role="alert">
-          <strong>Something went wrong connecting to the dispatch service.</strong>
-          <p style="margin-top:0.35rem;">Please message us directly so your project inquiry is never lost:</p>
-          <div style="margin-top:0.5rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
-            <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20tried%20submitting%20an%20inquiry%20via%20the%20website"
-              target="_blank" rel="noopener noreferrer">WhatsApp: +91 91860 61401</a>
-            <span>·</span>
-            <a href="mailto:info@heisenworks.in?subject=Project%20Inquiry%20from%20Website">Email:
-              info@heisenworks.in</a>
-          </div>
-        </div>
+<!-- COOKIE CONSENT NOTICE BANNER -->
+<div id="cookie-banner" role="region" aria-label="Cookie consent">
+  <p>We respect your privacy under the DPDP Act 2023. We do not use third-party ad tracking or sell personal data.</p>
+  <div class="cookie-actions">
+    <button class="cookie-btn cookie-btn-accept" onclick="window.acceptCookies()">Got it</button>
+    <button class="cookie-btn cookie-btn-dismiss" onclick="window.dismissCookies()">Dismiss</button>
+  </div>
+</div>
 
-        <form class="modal-form" id="project-request-form">
-          <input type="text" name="_hp_verify" id="req-hp" style="display:none" tabindex="-1" autocomplete="off" />
-          <div class="form-field">
-            <label class="form-label" for="req-name">Name</label>
-            <input type="text" id="req-name" name="name" autocomplete="name" class="form-input" placeholder="Your name"
-              required />
-          </div>
-          <div class="form-field">
-            <label class="form-label" for="req-email">Email</label>
-            <input type="email" id="req-email" name="email" autocomplete="email" spellcheck="false" class="form-input"
-              placeholder="you@company.com" required />
-          </div>
-          <div class="form-field">
-            <label class="form-label" for="req-project">Project Details</label>
-            <textarea id="req-project" name="project" autocomplete="off" rows="4" class="form-textarea"
-              placeholder="A few words about your scope, timeline, and goals." required></textarea>
-          </div>
-          <div
-            style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-top:1.5rem;">
-            <span style="font-size:0.8125rem; color:#64748b;">We reply within one business day.</span>
-            <button type="submit" class="pill-btn pill-btn-dark" id="modal-submit-btn">
-              <span class="pill-inner">
-                <span id="modal-submit-text">Send request</span>
-                <span class="pill-badge">→</span>
-              </span>
-            </button>
-          </div>
-          <p class="form-privacy-note">We treat your data confidentially under the DPDP Act 2023. No spam, ever. Read
-            our <a href="/privacy" target="_blank">Privacy Policy</a>.</p>
-        </form>
-      </div>
-
-      <div id="modal-success-state" class="modal-success">
-        <div class="success-icon-badge">
-          <img src="assets/images/logos/heisenworks-logo-amber.png" alt="Success" width="36" height="36"
-            style="width:2.25rem; height:2.25rem; object-fit:contain" loading="lazy" decoding="async" />
-        </div>
-        <h2 class="modal-h2" style="font-size:1.6rem;">Request Received</h2>
-        <p style="color:#64748b; font-size:0.95rem; margin-top:0.5rem; max-width:360px;">
-          Thanks for reaching out! Our team will review your project details and get back to you within one business
-          day.
-        </p>
-        <button type="button" class="pill-btn pill-btn-dark" style="margin-top:1.5rem;"
-          onclick="window.closeRequestModal()">
-          <span class="pill-inner">Close</span>
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="shell footer-inner">
+    <div class="footer-cta-row">
+      <h2 class="footer-cta-h2">Have an ambitious project in mind? Let's build together.</h2>
+      <div class="footer-cta-actions">
+        <button type="button" class="pill-btn pill-btn-outline" style="border-color:rgba(255,255,255,0.2); color:#fff;" onclick="window.openReviewModal()">
+          <span class="pill-inner">Leave a Review ↗</span>
+        </button>
+        <button type="button" class="pill-btn pill-btn-light" onclick="window.openRequestModal()">
+          <span class="pill-inner">Start a Project →</span>
         </button>
       </div>
     </div>
-  </div>
 
-  <!-- FLOATING WHATSAPP BUTTON -->
-  <a href="https://wa.me/919186061401?text=Hi%20HeisenWorks%2C%20I%20am%20interested%20in%20discussing%20a%20project"
-    target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn"
-    aria-label="Chat with HeisenWorks on WhatsApp">
-    <svg class="floating-whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
-      <path
-        d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.42 0-2.82-.37-4.06-1.07l-.29-.17-3.12.82.83-3.04-.19-.31a8.196 8.196 0 0 1-1.26-4.47c0-4.54 3.7-8.24 8.24-8.24zm4.52 11.64c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.41-1.75-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.49-.4-.42-.56-.43h-.47c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08 0 1.23.89 2.42 1.02 2.59.13.17 1.76 2.68 4.26 3.76.6.26 1.06.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.12-.23-.19-.48-.31z" />
-    </svg>
-    <span class="whatsapp-pulse-dot"></span>
-    <span class="whatsapp-text">Chat on WhatsApp</span>
-  </a>
-
-  <!-- COOKIE CONSENT NOTICE BANNER -->
-  <div id="cookie-banner" role="region" aria-label="Cookie consent">
-    <p>We respect your privacy under the DPDP Act 2023. We do not use third-party ad tracking or sell personal data.</p>
-    <div class="cookie-actions">
-      <button class="cookie-btn cookie-btn-accept" onclick="window.acceptCookies()">Got it</button>
-      <button class="cookie-btn cookie-btn-dismiss" onclick="window.dismissCookies()">Dismiss</button>
-    </div>
-  </div>
-
-  <!-- FOOTER -->
-  <footer id="footer">
-    <div class="shell footer-inner">
-      <div class="footer-cta-row">
-        <h2 class="footer-cta-h2">Have an ambitious project in mind? Let's build together.</h2>
-        <div class="footer-cta-actions">
-          <button type="button" class="pill-btn pill-btn-outline"
-            style="border-color:rgba(255,255,255,0.2); color:#fff;" onclick="window.openReviewModal()">
-            <span class="pill-inner">Leave a Review ↗</span>
-          </button>
-          <button type="button" class="pill-btn pill-btn-light" onclick="window.openRequestModal()">
-            <span class="pill-inner">Start a Project →</span>
-          </button>
+    <div class="footer-columns">
+      <div class="footer-brand-col">
+        <div class="footer-brand-logo">
+          <img src="assets/images/logos/heisenworks-logo-light.png" alt="HeisenWorks" class="brand-logo-img" width="32" height="32" loading="eager" decoding="async" />
+          <span class="brand-divider"></span>
+          <span style="font-weight: 600; letter-spacing: -0.02em">HeisenWorks</span>
         </div>
+        <p class="footer-tagline">
+          Independent engineering and design studio crafting resilient websites, telemetry interfaces, and brand systems.
+        </p>
+        <p style="margin-top:0.75rem; font-size:0.8125rem; color: var(--text-muted-dark);">
+          Est. 2025 · Independent engineering &amp; design studio crafting high-performance digital products.
+        </p>
       </div>
 
-      <div class="footer-columns">
-        <div class="footer-brand-col">
-          <div class="footer-brand-logo">
-            <img src="assets/images/logos/heisenworks-logo-light.png" alt="HeisenWorks" class="brand-logo-img"
-              width="32" height="32" loading="eager" decoding="async" />
-            <span class="brand-divider"></span>
-            <span style="font-weight: 600; letter-spacing: -0.02em">HeisenWorks</span>
-          </div>
-          <p class="footer-tagline">
-            Independent engineering and design studio crafting resilient websites, telemetry interfaces, and brand
-            systems.
-          </p>
-          <p style="margin-top:0.75rem; font-size:0.8125rem; color: var(--text-muted-dark);">
-            Est. 2025 · Independent engineering &amp; design studio crafting high-performance digital products.
-          </p>
-        </div>
-
-        <div>
-          <div class="footer-col-title">Studio</div>
-          <ul class="footer-links-list">
-            <li><a href="/team">Our Team</a></li>
-            <li><a href="/work">Selected Work</a></li>
-            <li><a href="/services">Services</a></li>
-            <li><a href="/pricing">Plans &amp; Retainers</a></li>
-            <li><a href="/reviews">Client Reviews</a></li>
-            <li><a href="/contact">Contact</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-social-col">
-          <div class="footer-col-title">Direct Channels</div>
-          <ul class="footer-links-list">
-            <li><a href="https://wa.me/919186061401" target="_blank" rel="noopener noreferrer">WhatsApp: +91 91860
-                61401</a></li>
-            <li><a href="mailto:info@heisenworks.in">Email: info@heisenworks.in</a></li>
-            <li><a href="https://www.linkedin.com/company/heisenworks/" target="_blank"
-                rel="noopener noreferrer">LinkedIn</a></li>
-            <li><a href="https://www.instagram.com/heisenworks.in?psln=MWUwemU5YjZ0d2Q2dw==" target="_blank"
-                rel="noopener noreferrer">Instagram</a></li>
-          </ul>
-        </div>
+      <div>
+        <div class="footer-col-title">Studio</div>
+        <ul class="footer-links-list">
+          <li><a href="/team">Our Team</a></li>
+          <li><a href="/work">Selected Work</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/pricing">Plans &amp; Retainers</a></li>
+          <li><a href="/reviews">Client Reviews</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
       </div>
 
-      <div class="footer-legal-bar">
-        <span>© <span id="footer-year">2026</span> HeisenWorks. All rights reserved. Registered in India.</span>
-        <div class="footer-legal-links">
-          <a href="/privacy">Privacy Policy</a>
-          <a href="/terms">Terms of Service</a>
-          <a href="/sitemap.xml">Sitemap</a>
-        </div>
+      <div class="footer-social-col">
+        <div class="footer-col-title">Direct Channels</div>
+        <ul class="footer-links-list">
+          <li><a href="https://wa.me/919186061401" target="_blank" rel="noopener noreferrer">WhatsApp: +91 91860 61401</a></li>
+          <li><a href="mailto:info@heisenworks.in">Email: info@heisenworks.in</a></li>
+          <li><a href="https://www.linkedin.com/company/heisenworks/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/heisenworks.in?psln=MWUwemU5YjZ0d2Q2dw==" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
       </div>
     </div>
-  </footer>
 
-  <script src="js/main.js"></script>
-  <script src="js/services.js?v=20261201a"></script>
+    <div class="footer-legal-bar">
+      <span>© <span id="footer-year">2026</span> HeisenWorks. All rights reserved. Registered in India.</span>
+      <div class="footer-legal-links">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/services.js?v=20261201a"></script>
 </body>
-
 </html>
